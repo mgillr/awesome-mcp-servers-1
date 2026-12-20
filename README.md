@@ -461,6 +461,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
 
+- [atsp-protocol/x402-conformance](https://github.com/atsp-protocol/x402-conformance) - x402 payment safety checks: validate a 402 answer before paying, and prove a resource server never serves content before settlement. Never pays or touches mainnet.
 <br />
 
 ## 🔌 <a name="iot"></a>IoT
